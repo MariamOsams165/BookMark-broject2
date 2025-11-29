@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMark</title> 
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+   
+
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+PT:wght@100..400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+     <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="contain">
+        <div class="container">
+         <div class="address mt-5">
+               <h1 class="mt-5">BookMark</h1>
+         </div>
+         <!-- <hr> -->
+          <div class="line "></div>
+
+         <div class="favorit d-flex">
+            <div class="icon">
+                <i class="fa-solid fa-bookmark"></i>
+            </div>
+            <h2>Bookmark your favorite sites</h2>
+             <div class="icon">
+                <i class="fa-solid fa-bookmark"></i>
+            </div>
+         </div>
+
+      <div class="form">
+<label for="name"> <i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+<input oninput="validateInput(inputRegex.URL , this)" type="text" id="NameInput" class="form-control" placeholder="Bookmark Name">
+<p class="fs-8 text-danger mt-2 d-none">pleace enter a true name</p>
+
+<label for="url"><i class="fa-solid fa-link"></i> Site URL</label>
+<input oninput="validateInput(inputRegex.Name , this)" type="text" id="urlInput" class="form-control" placeholder="Website URL">
+<p class="fs-8 text-danger mt-2 d-none">pleace enter a true URL</p>
+
+
+      </div  >
+
+         <button onclick="adding()" type="submit" class="btn-1  mb-4 " id="submit">Submit</button>
+        </div>
+    </div>
+<!-- table  -->
+
+<div class="container">
+     <table class="table   ">
+    <tr>
+        <th>Index</th>
+        <th>Website Name</th>
+        <th>visit</th>
+        <th>Delet</th>
+    </tr>
+
+<tbody id="tableData">
+
+
+  
+</tbody>
+</table>
+</div>
+
+
+
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/test.js"></script>
+</body>
+</html>
